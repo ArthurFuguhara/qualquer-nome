@@ -1,0 +1,14 @@
+# Perfil de [Arthur Cesar Fuguhara]
+## Sobre mim
+- Estudante de [Casd]
+- Aprendendo Git e GitHub
+- Meta: Tornar-me desenvolvedor ou programador(a)
+## Habilidades em desenvolvimento
+- [ ] Git básico
+- [ ] HTML/CSS
+- [ ] JavaScript
+- [ ] Trabalho em equipe
+## Contato
+- GitHub: @seu-usuario
+- E-mail: 0000000000000000
+*Criado em: [03/03/2026]*
